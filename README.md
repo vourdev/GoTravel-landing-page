@@ -6,7 +6,7 @@ The site has no backend, database or analytics. All content ships with the bundl
 
 ## Features
 
-- **Pixel-matched to the design.** The layout follows the mockups in [`GoTravel Landing Page/`](./GoTravel%20Landing%20Page) at 1920px (desktop) and 393px (mobile), with responsive breakpoints in between.
+- **Pixel-matched to the design.** The layout follows the desktop (1920px) and mobile (393px) mockups, with responsive breakpoints in between.
 - **Sections:** navigation with dropdowns, hero with benefits, travel steps with animated ratings, services, latest news, the "Explore more" location carousel, the Frequent Traveler sign-up form, testimonials and the footer.
 - **Mobile menu:** slide-in panel with collapsible dropdowns.
 - **Location carousel:** shows 6 cards at a time and moves 3 per click. A button turns grey when it is disabled.
@@ -46,7 +46,6 @@ npm run dev       # start the dev server and open http://localhost:5173
 
 ```
 .
-├── GoTravel Landing Page/     # Design mockups (reference only, not shipped)
 ├── public/                    # Static assets served from "/"
 │   ├── hero.webp
 │   ├── swimmingDudes.webp
@@ -145,14 +144,3 @@ The Frequent Traveler form is front-end only:
 - Output directory: `dist`
 - Environment variables: none
 
-The design mockups folder is excluded from Vercel uploads by `.vercelignore`.
-
-## Design reference
-
-[`GoTravel Landing Page/`](./GoTravel%20Landing%20Page) contains the source mockups:
-
-- `Desktop - 1920px.png` and `Mobile 393px.png`: full page
-- `Desktop - 3 More Locations.png`: carousel after one "next" click
-- `Desktop - Form Success.png`: form success state
-- `Mobile - Mobile Menu*.png`: mobile menu, closed and with Services open
-- `Desktop - Explore More Loading Error.png`: legacy error state, unused now that the data is static
